@@ -1,0 +1,12 @@
+{
+  "name": "ps5-ul",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CVE-2026-43720 userland surface with S268 verdict",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "validate": "node harness/validate.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
